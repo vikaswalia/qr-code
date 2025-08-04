@@ -499,7 +499,12 @@ class Generator
      */
     public function getEye(): EyeInterface
     {
-       return $this->eyeStyle;
+        if ($this->eyeStyle === 'circle') {
+            return SimpleCircleEye::instance();
+        }
+        
+        // Default to SquareEye if no style is set or if 'square' is specified
+        return SquareEye::instance();
     }
 
     /**

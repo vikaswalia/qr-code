@@ -2,22 +2,24 @@
     "name": "vikaswalia/qr-code",
     "description": "QR code generator made for Laravel.",
     "keywords": ["qrcode", "laravel", "vikas", "generator", "wrapper"],
-    "homepage": "https://vikaswalia.com",
     "license" : "MIT",
     "authors": [
         {
             "name": "Vikas Walia",
-            "email": "info@vikaswalia.com"
+            "email": "vwindia@gmail.com",
+            "homepage": "https://github.com/vikaswalia",
+            "role": "Developer"
         }
     ],
     "require": {
-        "php": ">=7.2|^8.0",
-      	"ext-gd": "*",
-        "bacon/bacon-qr-code": "^2.0"
+        "php": "^8.1",
+        "ext-gd": "*",
+        "bacon/bacon-qr-code": "^3.0"
     },
     "require-dev": {
-        "mockery/mockery": "~1",
-        "phpunit/phpunit": "~9"
+        "mockery/mockery": "^1.5",
+        "phpunit/phpunit": "^10.0",
+        "orchestra/testbench": "^8.0"
     },
     "suggest": {
         "ext-imagick": "Allows the generation of PNG QrCodes.",
