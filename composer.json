@@ -1,13 +1,13 @@
 {
-    "name": "altumcode/simple-qrcode",
-    "description": "Simple QrCode is a QR code generator made for Laravel.",
-    "keywords": ["qrcode", "laravel", "simple", "generator", "wrapper"],
-    "homepage": "https://www.simplesoftware.io/#/docs/simple-qrcode",
+    "name": "vikaswalia/qr-code",
+    "description": "QR code generator made for Laravel.",
+    "keywords": ["qrcode", "laravel", "vikas", "generator", "wrapper"],
+    "homepage": "https://vikaswalia.com",
     "license" : "MIT",
     "authors": [
         {
-            "name": "Simple Software LLC",
-            "email": "support@simplesoftware.io"
+            "name": "Vikas Walia",
+            "email": "info@vikaswalia.com"
         }
     ],
     "require": {
@@ -25,16 +25,16 @@
     },
     "autoload": {
         "psr-4": {
-            "SimpleSoftwareIO\\QrCode\\": "src"
+            "vikaswalia\\QrCode\\": "src"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "SimpleSoftwareIO\\QrCode\\QrCodeServiceProvider"
+                "vikaswalia\\QrCode\\QrCodeServiceProvider"
             ],
             "aliases": {
-                "QrCode": "SimpleSoftwareIO\\QrCode\\Facades\\QrCode"
+                "QrCode": "vikaswalia\\QrCode\\Facades\\QrCode"
             }
         }
     }

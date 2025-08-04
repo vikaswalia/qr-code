@@ -1,6 +1,6 @@
 <?php
 
-namespace SimpleSoftwareIO\QrCode;
+namespace vikaswalia\QrCode;
 
 use BaconQrCode\Common\ErrorCorrectionLevel;
 use BaconQrCode\Encoder\Encoder;
@@ -29,7 +29,7 @@ use BaconQrCode\Renderer\RendererStyle\RendererStyle;
 use BaconQrCode\Writer;
 use BadMethodCallException;
 use InvalidArgumentException;
-use SimpleSoftwareIO\QrCode\DataTypes\DataTypeInterface;
+use vikaswalia\QrCode\DataTypes\DataTypeInterface;
 
 class Generator
 {
@@ -194,7 +194,7 @@ class Generator
      *
      * @param  string  $filepath
      * @param  float  $percentage
-     * @param  SimpleSoftwareIO\QrCode\boolean|bool  $absolute
+     * @param  vikaswalia\QrCode\boolean|bool  $absolute
      * @return Generator
      */
     public function merge(string $filepath, float $percentage = .2, bool $absolute = false): self
@@ -567,7 +567,7 @@ class Generator
     {
         $method = ucfirst($method);
 
-        $class = "SimpleSoftwareIO\QrCode\DataTypes\\".$method;
+        $class = "vikaswalia\QrCode\DataTypes\\".$method;
 
         return $class;
     }

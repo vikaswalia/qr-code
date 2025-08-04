@@ -1,6 +1,6 @@
 <?php
 
-namespace SimpleSoftwareIO\QrCode;
+namespace vikaswalia\QrCode;
 
 use Illuminate\Support\ServiceProvider;
 
